@@ -32,7 +32,7 @@ Steps I took to get it running with copy of source code:
 ```
 mkdir bottest
 cd bottest
-git clone git@github.com:andrewsage/slackbot.git
+git clone https://github.com/andrewsage/slackbot.git
 cd slackbot
 python setup.py develop
 virtualenv venv
