@@ -10,5 +10,6 @@ cd slackbot
 python setup.py develop
 virtualenv venv
 source venv/bin/activate
+pip install codethecity-slackbot
 pip install -r requirements.txt
 ```
