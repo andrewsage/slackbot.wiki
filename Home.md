@@ -16,7 +16,7 @@ Create a simple trial program by creating a file called first.py:
 ```
 from slackbot.slackbot import SlackBot
 
-print("Hello world")
+print("I need pizza")
 ```
 
 Run it:
