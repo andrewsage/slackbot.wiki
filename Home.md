@@ -25,6 +25,18 @@ Run it:
 python first.py
 ```
 
+It should display:
+
+```
+I need pizza
+```
+
+Once finished, to shut down the virtual environment use:
+
+```
+deactivate
+```
+
 # Using the source code
 
 Steps I took to get it running with copy of source code:
@@ -39,10 +51,4 @@ virtualenv venv
 source venv/bin/activate
 pip install codethecity-slackbot
 pip install -r requirements.txt
-```
-
-Once finished, to shut down the virtual environment use:
-
-```
-deactivate
 ```
