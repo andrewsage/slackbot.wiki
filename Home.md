@@ -1,6 +1,33 @@
 Welcome to the slackbot wiki!
 
-Steps I took to get it running:
+# Using it in your own code
+
+Simple steps to run to use the code in your own project:
+
+```
+mkdir bottest
+cd bottest
+virtualenv venv
+source venv/bin/activate
+pip install codethecity-slackbot
+```
+Create a simple trial program by creating a file called first.py:
+
+```
+from slackbot.slackbot import SlackBot
+
+print("Hello world")
+```
+
+Run it:
+
+```
+python first.py
+```
+
+# Using the source code
+
+Steps I took to get it running with copy of source code:
 
 ```
 mkdir bottest
